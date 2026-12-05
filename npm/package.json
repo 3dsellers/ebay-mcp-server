@@ -1,7 +1,7 @@
 {
   "name": "3dsellers-mcp",
   "version": "1.0.1",
-  "description": "Connect Claude Desktop, Windsurf, Cline, Zed or any stdio MCP client to the hosted 3Dsellers MCP server for eBay, Amazon, Walmart, Etsy, Shopify and TikTok Shop sellers. 170+ tools. No eBay developer account.",
+  "description": "Connect Claude Desktop, Windsurf, Cline, Zed or any stdio MCP client to the hosted 3Dsellers MCP server for eBay, Amazon, Walmart, Etsy, Shopify and TikTok Shop sellers. 180+ tools. No eBay developer account.",
   "mcpName": "com.3dsellers/mcp",
   "type": "module",
   "bin": {

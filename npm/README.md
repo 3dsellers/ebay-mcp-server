@@ -2,7 +2,7 @@
 
 Connect Claude Desktop, Windsurf, Cline, Zed or any stdio MCP client to the hosted [3Dsellers MCP server](https://github.com/3dsellers/ebay-mcp-server) for eBay, Amazon, Walmart, Etsy, Shopify and TikTok Shop sellers.
 
-170+ tools for products, listings, inventory, orders, bulk edits, CSV imports, buyer messages and eBay Promoted Listings. No eBay developer account, no marketplace API keys.
+180+ tools for products, listings, inventory, orders, bulk edits, CSV imports, buyer messages and eBay Promoted Listings. No eBay developer account, no marketplace API keys.
 
 ## Setup
 
